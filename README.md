@@ -151,7 +151,3 @@ The model predicts house prices based on:
 ## 📄 License
 
 This project is developed for educational and learning purposes.
-
-## 📄 License
-
-This project is developed for educational and learning purposes.
